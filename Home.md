@@ -7,10 +7,8 @@ To add a new component:
 4. Fill the new-comp.js file with the following template
 
 `define(['knockout', 'text!./new-comp.html', 'knockout-postbox'], function(ko, template) {`
-
     `function ViewModel() {`
         `var self = this;`
-
         `self.globalVar = null;`
     `};`
     
