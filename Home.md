@@ -6,16 +6,16 @@ To add a new component:
 `ko.components.register('new-comp', {require: 'components/new-comp/new-comp'});`
 4. Fill the new-comp.js file with the following template
 
-`define(['knockout', 'text!./new-comp.html', 'knockout-postbox'], function(ko, template) {`
-    `function ViewModel() {`
-        `var self = this;`
-        `self.globalVar = null;`
-    `};`
+define(['knockout', 'text!./new-comp.html', 'knockout-postbox'], function(ko, template) {
+    function ViewModel() {
+        var self = this;
+        self.globalVar = null;
+    };
     
-    `return {`
-        `viewModel: ViewModel,`
-        `template: template`
-    `};`
-`});`
+    return {
+        viewModel: ViewModel,
+        template: template
+    };
+});
 
 All code goes in ViewModel.
